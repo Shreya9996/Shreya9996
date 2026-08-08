@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shreya Patil
 
-### 🚀 AI/ML Enthusiast | Data Science | Generative AI | Backend Development
+### 🚀 AI/ML Enthusiast | Data Science | Generative AI
 
 I'm a Third-Year B.Tech Computer Science student passionate about building
 real-world applications using **AI, Machine Learning, Generative AI, and Automation**.
