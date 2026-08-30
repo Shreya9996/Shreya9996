@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shreya Patil
+# 👋 Hi, I'm Shreya  Gurbas Patil
 
 ### 🚀 AI/ML Enthusiast | Data Science | Generative AI
 
