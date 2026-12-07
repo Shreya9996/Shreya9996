@@ -1,241 +1,190 @@
 # 👋 Hi, I'm Shreya Gurbas Patil
 
-### AI/ML Engineer in Progress | Data Science | Generative AI | Agentic AI
+### 🚀 AI/ML Enthusiast \| Data Science \| Generative AI
 
-Building intelligent systems that transform ideas into real-world applications.
+I'm a Third-Year B.Tech Computer Science student passionate about
+building real-world applications using **AI, Machine Learning,
+Generative AI, and Automation**.
 
-I'm a Third-Year Computer Science Engineering student passionate about **Artificial Intelligence, Machine Learning, Generative AI, and Autonomous AI Agents**.
+I enjoy turning ideas into practical systems using Python, AI models,
+APIs, RAG pipelines, automation workflows, and data visualization.
 
-I enjoy experimenting with LLMs, building RAG pipelines, developing multi-agent workflows, and connecting AI models with real-world tools and APIs.
+------------------------------------------------------------------------
 
-Currently exploring the intersection of **LLMs + Agentic Workflows + Model Context Protocol (MCP)** to build intelligent and scalable AI applications.
+## 🧑‍💻 About Me
 
----
+-   🎓 B.Tech Computer Science Engineering Student
+-   🤖 Interested in AI, Machine Learning & Generative AI
+-   📊 Aspiring Data Scientist
+-   🧠 Exploring RAG, LLMs, AI Agents & Deep Learning
+-   ⚙️ Building backend systems with FastAPI
+-   🔄 Creating workflow automations using n8n
+-   📈 Experienced with Power BI & Data Analytics
+-   🌱 Currently improving my skills in Deep Learning, NLP & GenAI
 
-## 🧠 About Me
+------------------------------------------------------------------------
 
-- 🎓 Third-Year B.Tech Computer Science Engineering Student
-- 🤖 Focused on AI, Machine Learning & Generative AI
-- 📊 Aspiring Data Scientist / AI Engineer
-- 🧩 Exploring Agentic AI, LangGraph & Model Context Protocol (MCP)
-- 🔎 Building RAG applications with LLMs and Vector Databases
-- ⚙️ Developing AI-powered backend systems using Python & FastAPI
-- 🔄 Exploring intelligent automation with n8n
-- 📈 Interested in Deep Learning, NLP & Explainable AI
+## 🛠️ Tech Stack
 
-**My goal:** Build production-oriented AI systems that can reason, retrieve information, use tools, and automate complex tasks.
+### 💻 Programming Languages
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## ⚡ Technical Arsenal
+### 🤖 AI / Machine Learning
 
-### 👩‍💻 Programming Languages
+![Scikit
+Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
+### 🧠 Generative AI / LLM
 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![Mistral](https://img.shields.io/badge/Mistral-000000?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
+**RAG • LLM Applications • AI Agents • Prompt Engineering • Embeddings •
+Vector Databases**
 
-\
+### 🌐 Web Development
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
-### 🤖 AI / Machine Learning / Deep Learning
+### 📊 Data & Visualization
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power
+BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
+### ⚙️ Tools & Platforms
 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-
-\
-
-
-### 🧠 Generative AI & Agentic AI
-
-
-
-
-
-\
-
-
-**Core Concepts**
-
-`LLMs` `RAG` `CRAG` `AI Agents` `Multi-Agent Systems` `Tool Calling` `Embeddings` `Vector Search` `Prompt Engineering`
-
-### 🔌 Agent Infrastructure & Automation
-
-
-
-\
-
-
-### 🌐 Backend & Development
-
-
-
-
-\
-
-
-### 📊 Data Analytics & Visualization
-
-
-\
-
-
-### 🛠️ Tools & Databases
-
-
-
-
-\
-
-
----
+------------------------------------------------------------------------
 
 ## 🚀 Featured Projects
 
-### 🤖 1. AutoML Agent — Agentic Machine Learning Pipeline
+### 🎬 AI Meeting Assistant
 
-An agentic machine learning system designed to automate the end-to-end ML development lifecycle.
+AI-powered meeting/video analysis system using:
 
-**Key Capabilities**
+-   🎙️ OpenAI Whisper for speech-to-text
+-   🧠 Mistral LLM
+-   🔎 RAG pipeline
+-   🗄️ Chroma Vector Database
+-   🧩 LangChain
+-   🎯 Meeting summarization
+-   📌 Action item extraction
+-   🔑 Key decision extraction
+-   ❓ Open question detection
+-   💬 Interactive meeting Q&A
 
-- Dataset understanding and profiling
-- Automated data cleaning and preprocessing
-- Intelligent feature engineering
-- ML model selection and training
-- Cross-validation and model evaluation
-- Explainable AI and model interpretation
-- LLM-generated analytical insights
+**Tech:** Python • Whisper • Mistral • LangChain • ChromaDB • RAG
 
-**Tech Stack:** Python · LangGraph · Scikit-learn · Pandas · NumPy · SHAP
+------------------------------------------------------------------------
 
----
+### 🏥 AI-Powered Rural Healthcare Medication Management System
 
-### 🏥 2. MediNova — AI-Powered Medication Management
+A healthcare platform designed to help patients manage handwritten
+prescriptions and medication schedules.
 
-A healthcare technology platform designed to simplify prescription and medicine management, particularly for rural healthcare users.
+**Features:**
 
-**Key Capabilities**
+-   📷 Prescription processing
+-   🔍 OCR-based medicine extraction
+-   🤖 AI-powered prescription understanding
+-   📅 Medicine reminders
+-   🔔 Automated notifications
+-   👨‍👩‍👧 Relative notification system
+-   🔄 n8n automation workflows
 
-- Prescription upload and management
-- Medicine information and confirmation workflow
-- Patient-specific medication records
-- Medicine scheduling and reminder management
-- Secure authentication and user-specific data
-- Backend APIs and database integration
+**Tech:** React • FastAPI • OCR • AI • n8n • Supabase
 
-**Tech Stack:** React · FastAPI · Python · PostgreSQL · Tailwind CSS
+------------------------------------------------------------------------
 
----
+### 💳 Explainable Loan Approval Prediction
 
-### 🎬 3. AI Meeting Assistant — RAG-Based Meeting Intelligence
+Machine Learning system for loan approval prediction with
+explainability.
 
-An AI-powered application that transforms meeting recordings into searchable and actionable information.
+**Features:**
 
-**Key Capabilities**
+-   🤖 Random Forest classification
+-   📊 Feature preprocessing
+-   🔎 SHAP-based explanations
+-   💡 Counterfactual recommendations
+-   ⚡ FastAPI backend
 
-- Speech-to-text using Whisper
-- Meeting summarization using LLMs
-- Semantic search over meeting content
-- Action item extraction
-- Key decision identification
-- Interactive meeting question answering
+**Tech:** Python • Scikit-learn • Random Forest • SHAP • FastAPI
 
-**Tech Stack:** Python · Whisper · Mistral · LangChain · ChromaDB · RAG
+------------------------------------------------------------------------
 
----
+### 📊 Aadhaar Update Burden Dashboard
 
-### 💳 4. Explainable Loan Approval Prediction
+Interactive data analytics dashboard designed to analyze Aadhaar update
+patterns and provide meaningful insights.
 
-An explainable machine learning application that predicts loan approval outcomes and provides interpretable insights.
+**Tech:** Power BI • Python • Pandas • Streamlit
 
-**Key Capabilities**
+------------------------------------------------------------------------
 
-- Random Forest classification
-- Data preprocessing and feature engineering
-- SHAP-based model explanations
-- Counterfactual recommendations
-- FastAPI integration
+### 🏥 Healthcare Outcome Prediction
 
-**Tech Stack:** Python · Scikit-learn · SHAP · FastAPI
+Machine Learning project focused on predicting healthcare outcomes using
+data preprocessing, feature engineering and classification techniques.
 
----
+**Tech:** Python • Pandas • Scikit-learn • Machine Learning
 
-### 📊 5. Aadhaar Update Burden Dashboard
+------------------------------------------------------------------------
 
-An interactive analytics dashboard designed to explore Aadhaar update patterns and uncover meaningful data insights.
+### 🤖 AI Test Case Generator
 
-**Tech Stack:** Power BI · Python · Pandas · Streamlit
+AI-powered application that generates software test cases from user
+requirements.
 
----
+**Tech:** React • Node.js • Gemini API • JavaScript
 
-### 🔬 6. AI Test Case Generator
+------------------------------------------------------------------------
 
-An AI-powered application that generates software test cases from natural-language requirements.
+### 🔄 n8n AI Automation Projects
 
-**Tech Stack:** React · Node.js · Gemini API · JavaScript
+Built multiple automation workflows including:
 
----
+-   🤖 Telegram AI Bot
+-   💬 WhatsApp Automation
+-   📧 Bulk Email Automation
+-   📄 Document Processing
+-   🗄️ Pinecone Vector Database workflows
+-   🧾 Invoice Automation
 
-## 🔌 Exploring Agentic AI & MCP
+**Tech:** n8n • AI APIs • Webhooks • REST APIs • Pinecone
 
-Currently exploring how autonomous agents interact with external tools and services.
+------------------------------------------------------------------------
 
-**Areas of Exploration**
+## 🧠 Currently Exploring
 
-- Model Context Protocol (MCP)
-- Building custom MCP servers using Python
-- STDIO-based MCP client-server communication
-- Integrating MCP tools with LangGraph
-- Multi-agent orchestration
-- Tool calling and structured outputs
-- Agentic workflow automation
-
-**Current Focus:** Building reusable MCP servers and integrating external tools into intelligent agent workflows.
-
----
-
-## 🌱 Currently Learning & Building
-
-| Area             | Focus                                     |
-| ---------------- | ----------------------------------------- |
-| Agentic AI       | LangGraph, Multi-Agent Systems            |
-| MCP              | Custom Servers, Clients, Tool Integration |
-| Generative AI    | RAG, CRAG, LLM Applications               |
-| Machine Learning | Model Optimization, Evaluation            |
-| Deep Learning    | Neural Networks, NLP                      |
-| Backend          | FastAPI, API Integration                  |
-| Data Science     | Statistics, EDA, Feature Engineering      |
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ShreyaPatil-007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ShreyaPatil-007\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaPatil-007&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaPatil-007\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ShreyaPatil-007&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShreyaPatil-007\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🐍 Contribution Activity
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/ShreyaPatil-007/ShreyaPatil-007/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ShreyaPatil-007/ShreyaPatil-007/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" /> \</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI enthusiasts, researchers, and people building innovative technology.
-
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 🐙 GitHub: [ShreyaPatil-007](https://github.com/ShreyaPatil-007)
-- 📧 Email: YOUR_EMAIL
-
----
-
-\<p align="center">
-&#x20; \<i>"Building intelligent systems, one experiment at a time."\</i>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you find my work interesting, consider exploring my repositories!
-\</p>
+``` text
+Generative AI
+      ↓
+LLMs → RAG → AI Agents → Tool Calling
+      ↓
+Vector Databases
+      ↓
+Production AI Applications
+```
